@@ -1,0 +1,25 @@
+# Core data science libraries
+pandas
+numpy
+scikit-learn
+statsmodels
+prophet
+
+# API server
+fastapi
+uvicorn[standard]
+pydantic
+
+# Dashboarding and visualization
+streamlit
+plotly
+requests
+
+# MLOps Tooling
+mlflow
+evidently
+
+# Utilities and testing
+joblib
+pytest
+notebook

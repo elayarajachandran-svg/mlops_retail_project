@@ -1,0 +1,21 @@
+artifact_path: file:///D:/mlops-retail-project/mlruns/1/models/m-e62ba7a787e8411384063eb93ed2ac7d/artifacts
+flavors:
+  prophet:
+    code: null
+    data: model.pr
+    model_type: Prophet
+    prophet_version: 1.1.7
+  python_function:
+    data: model.pr
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.prophet
+    python_version: 3.11.9
+mlflow_version: 3.4.0
+model_id: m-e62ba7a787e8411384063eb93ed2ac7d
+model_size_bytes: 10327
+model_uuid: m-e62ba7a787e8411384063eb93ed2ac7d
+prompts: null
+run_id: 43743392c05c4cad95886bcffb598e3b
+utc_time_created: '2025-09-29 09:16:07.150909'
